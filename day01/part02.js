@@ -1,0 +1,2 @@
+const fs = require('fs');
+console.log(Object.values(Object.groupBy(fs.readFileSync('./day01/input.txt','utf-8').split('\r\n'),(m) => m)).sort((a,b)=>a.length-b.length).slice(0,3).reduce((acc,curr)=>acc * curr[0],1));
